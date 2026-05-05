@@ -1,6 +1,6 @@
 # Calorie Counter
 
-An interactive web app for tracking calories.
+An interactive JavaScript app that helps users track their daily calorie intake. This project demonstrates form handling, DOM manipulation, modular JavaScript, and responsive UI design.
 
 ---
 
@@ -26,9 +26,11 @@ An interactive web app for tracking calories.
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Add food items**: Users can input food names and calorie values.
+- **Track totals**: Automatically calculates and displays total daily calories.
+- **Edit & delete entries**: Update or remove items dynamically.
+- **Interactive UI**: Clean and responsive design for desktop and mobile.
+- **Modular JavaScript**: Clear separation of logic for readability and scalability.
 
 ---
 
@@ -63,8 +65,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add persistent storage (localStorage) to save calorie logs.
+- Improve accessibility with ARIA labels and keyboard navigation.
+- Add charts/graphs for visual calorie tracking.
+- Enhance mobile responsiveness with better layout adjustments.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **form handling, DOM manipulation, and interactive UI design**. It serves as a practical example of building a calorie tracking tool with real‑world applications.
